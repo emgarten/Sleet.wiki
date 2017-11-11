@@ -61,7 +61,7 @@ Pushing multiple directories of nupkgs
 
 ## Delete
 
-Push adds packages to your feed. It can used to add individual packages or complete directories of packages.
+Delete removes packages from your feed. It can be used to remove a single version of a package, or all versions of a package using a given id.
 
 ``Usage: sleet delete [options]``
 
